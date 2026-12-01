@@ -34,6 +34,11 @@ class PseudocodigoVisitor(ParseTreeVisitor):
         return self.visitChildren(ctx)
 
 
+    # Visit a parse tree produced by PseudocodigoParser#asignacion_arreglo.
+    def visitAsignacion_arreglo(self, ctx:PseudocodigoParser.Asignacion_arregloContext):
+        return self.visitChildren(ctx)
+
+
     # Visit a parse tree produced by PseudocodigoParser#declaracion_funcion.
     def visitDeclaracion_funcion(self, ctx:PseudocodigoParser.Declaracion_funcionContext):
         return self.visitChildren(ctx)
@@ -64,8 +69,13 @@ class PseudocodigoVisitor(ParseTreeVisitor):
         return self.visitChildren(ctx)
 
 
-    # Visit a parse tree produced by PseudocodigoParser#ExprLlamadaFunc.
-    def visitExprLlamadaFunc(self, ctx:PseudocodigoParser.ExprLlamadaFuncContext):
+    # Visit a parse tree produced by PseudocodigoParser#mientras_stat.
+    def visitMientras_stat(self, ctx:PseudocodigoParser.Mientras_statContext):
+        return self.visitChildren(ctx)
+
+
+    # Visit a parse tree produced by PseudocodigoParser#para_stat.
+    def visitPara_stat(self, ctx:PseudocodigoParser.Para_statContext):
         return self.visitChildren(ctx)
 
 
@@ -74,8 +84,8 @@ class PseudocodigoVisitor(ParseTreeVisitor):
         return self.visitChildren(ctx)
 
 
-    # Visit a parse tree produced by PseudocodigoParser#ExprSumaResta.
-    def visitExprSumaResta(self, ctx:PseudocodigoParser.ExprSumaRestaContext):
+    # Visit a parse tree produced by PseudocodigoParser#ExprY.
+    def visitExprY(self, ctx:PseudocodigoParser.ExprYContext):
         return self.visitChildren(ctx)
 
 
@@ -99,8 +109,48 @@ class PseudocodigoVisitor(ParseTreeVisitor):
         return self.visitChildren(ctx)
 
 
+    # Visit a parse tree produced by PseudocodigoParser#ExprNegativo.
+    def visitExprNegativo(self, ctx:PseudocodigoParser.ExprNegativoContext):
+        return self.visitChildren(ctx)
+
+
     # Visit a parse tree produced by PseudocodigoParser#ExprArreglo.
     def visitExprArreglo(self, ctx:PseudocodigoParser.ExprArregloContext):
+        return self.visitChildren(ctx)
+
+
+    # Visit a parse tree produced by PseudocodigoParser#ExprLista.
+    def visitExprLista(self, ctx:PseudocodigoParser.ExprListaContext):
+        return self.visitChildren(ctx)
+
+
+    # Visit a parse tree produced by PseudocodigoParser#ExprMultDivMod.
+    def visitExprMultDivMod(self, ctx:PseudocodigoParser.ExprMultDivModContext):
+        return self.visitChildren(ctx)
+
+
+    # Visit a parse tree produced by PseudocodigoParser#ExprLlamadaFunc.
+    def visitExprLlamadaFunc(self, ctx:PseudocodigoParser.ExprLlamadaFuncContext):
+        return self.visitChildren(ctx)
+
+
+    # Visit a parse tree produced by PseudocodigoParser#ExprSumaResta.
+    def visitExprSumaResta(self, ctx:PseudocodigoParser.ExprSumaRestaContext):
+        return self.visitChildren(ctx)
+
+
+    # Visit a parse tree produced by PseudocodigoParser#ExprFalso.
+    def visitExprFalso(self, ctx:PseudocodigoParser.ExprFalsoContext):
+        return self.visitChildren(ctx)
+
+
+    # Visit a parse tree produced by PseudocodigoParser#ExprVerdadero.
+    def visitExprVerdadero(self, ctx:PseudocodigoParser.ExprVerdaderoContext):
+        return self.visitChildren(ctx)
+
+
+    # Visit a parse tree produced by PseudocodigoParser#ExprNo.
+    def visitExprNo(self, ctx:PseudocodigoParser.ExprNoContext):
         return self.visitChildren(ctx)
 
 
@@ -109,8 +159,8 @@ class PseudocodigoVisitor(ParseTreeVisitor):
         return self.visitChildren(ctx)
 
 
-    # Visit a parse tree produced by PseudocodigoParser#ExprMultDivMod.
-    def visitExprMultDivMod(self, ctx:PseudocodigoParser.ExprMultDivModContext):
+    # Visit a parse tree produced by PseudocodigoParser#ExprO.
+    def visitExprO(self, ctx:PseudocodigoParser.ExprOContext):
         return self.visitChildren(ctx)
 
 

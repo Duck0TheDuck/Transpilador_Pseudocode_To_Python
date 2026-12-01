@@ -1,6 +1,6 @@
 from dataclasses import dataclass
 from typing import Any
-from TokenType import TokenType
+from src.token_type import TokenType
 
 
 @dataclass
@@ -18,25 +18,39 @@ class Token:
         return self.__str__()
 
     def __eq__(self, other):
+        if not isinstance(other, Token):
+            return False
         return self.type == other.type
 
     def is_type(self, token_type: TokenType) -> bool:
         return self.type == token_type
 
-    # Palabras Reservadad/Keywords
+    # Palabras Reservadas/Keywords
     def is_KW_SI(self) -> bool: return self.is_type(TokenType.KW_SI)
+
+    def is_KW_ENTONCES(self) -> bool: return self.is_type(TokenType.KW_ENTONCES)
 
     def is_KW_SINO_SI(self) -> bool: return self.is_type(TokenType.KW_SINO_SI)
 
     def is_KW_SINO(self) -> bool: return self.is_type(TokenType.KW_SINO)
 
+    def is_KW_FIN_SI(self) -> bool: return self.is_type(TokenType.KW_FIN_SI)
+
     def is_KW_MIENTRAS(self) -> bool: return self.is_type(TokenType.KW_MIENTRAS)
+
+    def is_KW_FIN_MIENTRAS(self) -> bool: return self.is_type(TokenType.KW_FIN_MIENTRAS)
 
     def is_KW_PARA(self) -> bool: return self.is_type(TokenType.KW_PARA)
 
     def is_KW_EN(self) -> bool: return self.is_type(TokenType.KW_EN)
 
+    def is_KW_HACER(self) -> bool: return self.is_type(TokenType.KW_HACER)
+
+    def is_KW_FIN_PARA(self) -> bool: return self.is_type(TokenType.KW_FIN_PARA)
+
     def is_KW_FUNCION(self) -> bool: return self.is_type(TokenType.KW_FUNCION)
+
+    def is_KW_FIN_FUNCION(self) -> bool: return self.is_type(TokenType.KW_FIN_FUNCION)
 
     def is_KW_RETORNAR(self) -> bool: return self.is_type(TokenType.KW_RETORNAR)
 
@@ -115,14 +129,14 @@ class Token:
 
     def is_TOKEN_ERROR(self) -> bool: return self.is_type(TokenType.TOKEN_ERROR)
 
-    #Funciones de Clasificación
-
+    # Funciones de Clasificación
     def is_paReservada(self) -> bool:
         return self.type in [
-            TokenType.KW_SI, TokenType.KW_SINO_SI, TokenType.KW_SINO,
-            TokenType.KW_MIENTRAS, TokenType.KW_PARA, TokenType.KW_EN,
-            TokenType.KW_FUNCION, TokenType.KW_RETORNAR, TokenType.KW_IMPRIMIR,
-            TokenType.KW_LEER, TokenType.KW_INICIO, TokenType.KW_FIN
+            TokenType.KW_SI, TokenType.KW_ENTONCES, TokenType.KW_SINO_SI, TokenType.KW_SINO,
+            TokenType.KW_FIN_SI, TokenType.KW_MIENTRAS, TokenType.KW_FIN_MIENTRAS,
+            TokenType.KW_PARA, TokenType.KW_EN, TokenType.KW_HACER, TokenType.KW_FIN_PARA,
+            TokenType.KW_FUNCION, TokenType.KW_FIN_FUNCION, TokenType.KW_RETORNAR,
+            TokenType.KW_IMPRIMIR, TokenType.KW_LEER, TokenType.KW_INICIO, TokenType.KW_FIN
         ]
 
     def is_opAritmetico(self) -> bool:
@@ -175,4 +189,3 @@ class Token:
         if value is None:
             return self.is_type(token_type)
         return self.has_value(value) and self.is_type(token_type)
-

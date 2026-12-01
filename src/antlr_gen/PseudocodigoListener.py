@@ -53,6 +53,15 @@ class PseudocodigoListener(ParseTreeListener):
         pass
 
 
+    # Enter a parse tree produced by PseudocodigoParser#asignacion_arreglo.
+    def enterAsignacion_arreglo(self, ctx:PseudocodigoParser.Asignacion_arregloContext):
+        pass
+
+    # Exit a parse tree produced by PseudocodigoParser#asignacion_arreglo.
+    def exitAsignacion_arreglo(self, ctx:PseudocodigoParser.Asignacion_arregloContext):
+        pass
+
+
     # Enter a parse tree produced by PseudocodigoParser#declaracion_funcion.
     def enterDeclaracion_funcion(self, ctx:PseudocodigoParser.Declaracion_funcionContext):
         pass
@@ -107,12 +116,21 @@ class PseudocodigoListener(ParseTreeListener):
         pass
 
 
-    # Enter a parse tree produced by PseudocodigoParser#ExprLlamadaFunc.
-    def enterExprLlamadaFunc(self, ctx:PseudocodigoParser.ExprLlamadaFuncContext):
+    # Enter a parse tree produced by PseudocodigoParser#mientras_stat.
+    def enterMientras_stat(self, ctx:PseudocodigoParser.Mientras_statContext):
         pass
 
-    # Exit a parse tree produced by PseudocodigoParser#ExprLlamadaFunc.
-    def exitExprLlamadaFunc(self, ctx:PseudocodigoParser.ExprLlamadaFuncContext):
+    # Exit a parse tree produced by PseudocodigoParser#mientras_stat.
+    def exitMientras_stat(self, ctx:PseudocodigoParser.Mientras_statContext):
+        pass
+
+
+    # Enter a parse tree produced by PseudocodigoParser#para_stat.
+    def enterPara_stat(self, ctx:PseudocodigoParser.Para_statContext):
+        pass
+
+    # Exit a parse tree produced by PseudocodigoParser#para_stat.
+    def exitPara_stat(self, ctx:PseudocodigoParser.Para_statContext):
         pass
 
 
@@ -125,12 +143,12 @@ class PseudocodigoListener(ParseTreeListener):
         pass
 
 
-    # Enter a parse tree produced by PseudocodigoParser#ExprSumaResta.
-    def enterExprSumaResta(self, ctx:PseudocodigoParser.ExprSumaRestaContext):
+    # Enter a parse tree produced by PseudocodigoParser#ExprY.
+    def enterExprY(self, ctx:PseudocodigoParser.ExprYContext):
         pass
 
-    # Exit a parse tree produced by PseudocodigoParser#ExprSumaResta.
-    def exitExprSumaResta(self, ctx:PseudocodigoParser.ExprSumaRestaContext):
+    # Exit a parse tree produced by PseudocodigoParser#ExprY.
+    def exitExprY(self, ctx:PseudocodigoParser.ExprYContext):
         pass
 
 
@@ -170,12 +188,84 @@ class PseudocodigoListener(ParseTreeListener):
         pass
 
 
+    # Enter a parse tree produced by PseudocodigoParser#ExprNegativo.
+    def enterExprNegativo(self, ctx:PseudocodigoParser.ExprNegativoContext):
+        pass
+
+    # Exit a parse tree produced by PseudocodigoParser#ExprNegativo.
+    def exitExprNegativo(self, ctx:PseudocodigoParser.ExprNegativoContext):
+        pass
+
+
     # Enter a parse tree produced by PseudocodigoParser#ExprArreglo.
     def enterExprArreglo(self, ctx:PseudocodigoParser.ExprArregloContext):
         pass
 
     # Exit a parse tree produced by PseudocodigoParser#ExprArreglo.
     def exitExprArreglo(self, ctx:PseudocodigoParser.ExprArregloContext):
+        pass
+
+
+    # Enter a parse tree produced by PseudocodigoParser#ExprLista.
+    def enterExprLista(self, ctx:PseudocodigoParser.ExprListaContext):
+        pass
+
+    # Exit a parse tree produced by PseudocodigoParser#ExprLista.
+    def exitExprLista(self, ctx:PseudocodigoParser.ExprListaContext):
+        pass
+
+
+    # Enter a parse tree produced by PseudocodigoParser#ExprMultDivMod.
+    def enterExprMultDivMod(self, ctx:PseudocodigoParser.ExprMultDivModContext):
+        pass
+
+    # Exit a parse tree produced by PseudocodigoParser#ExprMultDivMod.
+    def exitExprMultDivMod(self, ctx:PseudocodigoParser.ExprMultDivModContext):
+        pass
+
+
+    # Enter a parse tree produced by PseudocodigoParser#ExprLlamadaFunc.
+    def enterExprLlamadaFunc(self, ctx:PseudocodigoParser.ExprLlamadaFuncContext):
+        pass
+
+    # Exit a parse tree produced by PseudocodigoParser#ExprLlamadaFunc.
+    def exitExprLlamadaFunc(self, ctx:PseudocodigoParser.ExprLlamadaFuncContext):
+        pass
+
+
+    # Enter a parse tree produced by PseudocodigoParser#ExprSumaResta.
+    def enterExprSumaResta(self, ctx:PseudocodigoParser.ExprSumaRestaContext):
+        pass
+
+    # Exit a parse tree produced by PseudocodigoParser#ExprSumaResta.
+    def exitExprSumaResta(self, ctx:PseudocodigoParser.ExprSumaRestaContext):
+        pass
+
+
+    # Enter a parse tree produced by PseudocodigoParser#ExprFalso.
+    def enterExprFalso(self, ctx:PseudocodigoParser.ExprFalsoContext):
+        pass
+
+    # Exit a parse tree produced by PseudocodigoParser#ExprFalso.
+    def exitExprFalso(self, ctx:PseudocodigoParser.ExprFalsoContext):
+        pass
+
+
+    # Enter a parse tree produced by PseudocodigoParser#ExprVerdadero.
+    def enterExprVerdadero(self, ctx:PseudocodigoParser.ExprVerdaderoContext):
+        pass
+
+    # Exit a parse tree produced by PseudocodigoParser#ExprVerdadero.
+    def exitExprVerdadero(self, ctx:PseudocodigoParser.ExprVerdaderoContext):
+        pass
+
+
+    # Enter a parse tree produced by PseudocodigoParser#ExprNo.
+    def enterExprNo(self, ctx:PseudocodigoParser.ExprNoContext):
+        pass
+
+    # Exit a parse tree produced by PseudocodigoParser#ExprNo.
+    def exitExprNo(self, ctx:PseudocodigoParser.ExprNoContext):
         pass
 
 
@@ -188,12 +278,12 @@ class PseudocodigoListener(ParseTreeListener):
         pass
 
 
-    # Enter a parse tree produced by PseudocodigoParser#ExprMultDivMod.
-    def enterExprMultDivMod(self, ctx:PseudocodigoParser.ExprMultDivModContext):
+    # Enter a parse tree produced by PseudocodigoParser#ExprO.
+    def enterExprO(self, ctx:PseudocodigoParser.ExprOContext):
         pass
 
-    # Exit a parse tree produced by PseudocodigoParser#ExprMultDivMod.
-    def exitExprMultDivMod(self, ctx:PseudocodigoParser.ExprMultDivModContext):
+    # Exit a parse tree produced by PseudocodigoParser#ExprO.
+    def exitExprO(self, ctx:PseudocodigoParser.ExprOContext):
         pass
 
 
